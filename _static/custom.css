@@ -1,0 +1,43 @@
+/* Identité visuelle KEPAR — style documentaire sobre */
+:root {
+  --kepar-navy: #14213d;
+  --kepar-blue: #24478f;
+  --kepar-light: #f5f7fa;
+  --kepar-border: #e2e8f0;
+  --kepar-text: #172033;
+  --kepar-muted: #64748b;
+}
+body, .bd-content {
+  color: var(--kepar-text);
+}
+.bd-sidebar-primary {
+  border-right: 1px solid var(--kepar-border);
+}
+.bd-sidebar .navbar-brand {
+  color: var(--kepar-navy);
+  font-weight: 750;
+}
+.bd-content .sd-card {
+  border: 1px solid var(--kepar-border);
+  border-radius: 10px;
+  box-shadow: none;
+}
+.bd-content .sd-card:hover {
+  border-color: var(--kepar-blue);
+}
+h1, h2, h3 {
+  color: var(--kepar-navy);
+}
+a {
+  color: var(--kepar-blue);
+}
+table {
+  font-size: 0.92rem;
+}
+table th {
+  background: var(--kepar-navy);
+  color: #fff;
+}
+.admonition {
+  border-radius: 8px;
+}

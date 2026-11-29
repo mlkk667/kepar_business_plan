@@ -1,0 +1,26 @@
+# Configuration du site KEPAR — Jupyter Book v1
+title: "KEPAR | Business plan"
+author: "Équipe projet KEPAR"
+copyright: "2026"
+logo: ""
+only_build_toc_files: true
+
+execute:
+  execute_notebooks: "off"
+
+html:
+  favicon: ""
+  use_repository_button: true
+  use_issues_button: false
+  use_edit_page_button: true
+  extra_css:
+    - _static/custom.css
+
+repository:
+  url: "https://github.com/VOTRE-PSEUDO/VOTRE-DEPOT"
+  branch: main
+  path_to_book: ""
+
+launch_buttons:
+  notebook_interface: "classic"
+  binderhub_url: ""

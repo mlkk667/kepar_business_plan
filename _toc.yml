@@ -1,0 +1,16 @@
+format: jb-book
+root: index
+parts:
+  - caption: "PRÉSENTATION"
+    chapters:
+      - file: index
+      - file: bmc
+  - caption: "PRÉVISIONS FINANCIÈRES"
+    chapters:
+      - file: hypotheses
+      - file: plan_financement
+      - file: compte_resultat
+      - file: tresorerie
+  - caption: "PILOTAGE DU PROJET"
+    chapters:
+      - file: risques
