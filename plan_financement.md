@@ -1,4 +1,4 @@
-# Document 1 — Plan de financement initial
+# Document 1 - Plan de financement initial
 
 ## Objectif
 
