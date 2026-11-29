@@ -1,6 +1,6 @@
 # Configuration du site KEPAR — Jupyter Book v1
 title: "KEPAR | Business plan"
-author: "Équipe projet KEPAR"
+author: "Jambar"
 copyright: "2026"
 logo: ""
 only_build_toc_files: true
@@ -17,7 +17,7 @@ html:
     - _static/custom.css
 
 repository:
-  url: "https://github.com/VOTRE-PSEUDO/VOTRE-DEPOT"
+  url: "https://github.com/mlkk667/kepar_business_plan"
   branch: main
   path_to_book: ""
 
